@@ -1,0 +1,7 @@
+<div class="card" [style.background-color]="hero.quest_completed ? 'lightgreen': 'white'">
+    <h3>{{ hero.name }}</h3>
+    <p>Potere: {{ hero.power }}</p>
+    <button (click)="complete_quest()" [disabled]="hero.quest_completed">
+        Missione Compiuta
+    </button>
+</div>
