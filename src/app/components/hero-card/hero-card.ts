@@ -1,9 +1,10 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { Hero } from '../../interfaces/hero';
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-hero-card',
-  imports: [],
+  imports: [RouterModule],
   templateUrl: './hero-card.html',
   styleUrl: './hero-card.css',
 })

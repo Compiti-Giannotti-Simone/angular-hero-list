@@ -1,0 +1,17 @@
+<div>
+  <h1>{{ title }}</h1>
+  <form [formGroup]="heroForm" (ngSubmit)="save()">
+    <div>
+      <label for="name">Name</label>
+      <input id="name" type="text" formControlName="name" />
+    </div>
+
+    <div>
+      <label for="power">Power</label>
+      <input id="power" type="text" formControlName="power" />
+    </div>
+    
+      <button type="submit">Save</button>
+      <button type="button" (click)="cancel()">Cancel</button>
+  </form>
+</div>

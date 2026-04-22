@@ -1,0 +1,14 @@
+<h1>Mission Control Center</h1>
+<div class="container">
+  Missioni completate: {{ totalCompleted }}
+</div>
+<div>
+    <app-hero-card *ngFor="let h of heroes" [hero]="h" (onQuestCompleted)="markAsDone($event)">
+    </app-hero-card>
+</div>
+
+<h1>Heroes Data</h1>
+<div>
+  <pre>{{ heroes | json }}</pre>
+</div>
+
